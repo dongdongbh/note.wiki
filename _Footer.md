@@ -1,1 +1,1 @@
-Your future is whatever you make it!
+Your future is whatever you make it, so make it a good one.
